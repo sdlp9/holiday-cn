@@ -26,4 +26,4 @@ jobs:
           target_sync_branch: 'master'             # 你的分支名（如 main 或 master）
           test_mode: false
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.PAT }}
