@@ -16,6 +16,7 @@ jobs:
       - name: Checkout target repo
         uses: actions/checkout@v4
         with:
+          token: ${{ secrets.PAT }}
           persist-credentials: true # 必须设为 true，后续同步才持有写入凭证
 
       - name: Sync upstream changes
